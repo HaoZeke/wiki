@@ -74,6 +74,8 @@ nav:
       - Glossary: reference/glossary.md
       - Structure gallery: reference/gallery.md
       - Publications: reference/publications.md
+      - Usage & Adoption Stats: stats.md
+      - Usage & Adoption Stats: stats.md
       - Earlier pages:
           - seams CLI: examples/cli.md
           - CHILL+: examples/chillPlus.md

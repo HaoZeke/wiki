@@ -1,0 +1,39 @@
+schema_version = 1
+
+[project]
+name = "d-SEAMS"
+slug = "dseams-wiki"
+docs_url = "https://wiki.dseams.info"
+repo = "d-SEAMS/seams-core"
+
+[registries]
+pypi = ["pydseamslib"]
+
+[scholarly]
+dois = [
+  { doi = "10.1021/acs.jcim.0c00031", label = "d-SEAMS (JCIM 2020)", own = true },
+  { doi = "10.1039/C9CP04902A", label = "Confined Topology (PCCP 2020)", own = true },
+  { doi = "10.1063/5.0046419", label = "Topological Unit Matching (JCP 2021)", own = true },
+]
+zenodo_records = [
+  { record_id = "21967327", label = "d-SEAMS 2.0 Reproducibility Archive", note = "(2026)" },
+]
+
+[antics]
+mode = "dashboard"
+share_token = ""
+domain = "wiki.dseams.info"
+period = "30d"
+embed = false
+
+[output]
+format = "mkdocs"
+json = "docs/assets/stats.json"
+svg = "docs/images/adoption_summary.svg"
+svg_doc_path = "images/adoption_summary.svg"
+page = "docs/stats.md"
+title = "Usage & Adoption Statistics"
+author = "d-SEAMS Core Team"
+privacy_note = "`d-SEAMS`, `seams`, and `pydseams` contain **zero** runtime telemetry and never phone home. All figures below come exclusively from public package registries, GitHub Releases, Zenodo, open bibliographic indexes, and cookieless Antics documentation aggregates."
+workflow_path = ".github/workflows/update_stats.yml"
+stats_json_url = "https://wiki.dseams.info/assets/stats.json"
