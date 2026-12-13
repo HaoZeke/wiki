@@ -1,0 +1,9 @@
+# d-SEAMS Wiki
+
+> Project guides, trajectory analysis examples, Lua references, and process notes for d-SEAMS.
+
+## Key Pages
+
+- [Wiki home](https://wiki.dseams.info/)
+- [d-SEAMS hub](https://dseams.info/)
+- [GitHub organization](https://github.com/d-SEAMS)
