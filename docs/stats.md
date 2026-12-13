@@ -28,4 +28,4 @@ Documentation pages on `wiki.dseams.info` use cookieless, privacy-respecting [An
 
 ## Updating These Statistics
 
-This page and `docs/assets/stats.json` are regenerated automatically each week by `.github/workflows/update_stats.yml` using `TurtleTech-ehf/meerkat`. Last updated: **2026-12-13T16:41:30Z**.
+This page and `docs/assets/stats.json` are regenerated automatically each week by `.github/workflows/update_stats.yml` using `TurtleTech-ehf/meerkat`. Last updated: **2026-12-13T17:03:09Z**.
