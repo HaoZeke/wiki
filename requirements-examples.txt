@@ -2,5 +2,5 @@
 # Kept separate from the MkDocs pins in requirements.txt.
 pydseamslib==2.14.0
 numpy==2.2.6
-matplotlib==3.10.7
+matplotlib==3.10.9
 linkcell==0.4.2
