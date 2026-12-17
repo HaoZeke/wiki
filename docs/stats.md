@@ -1,6 +1,6 @@
 # Usage & Adoption Statistics
 
-Public, aggregate adoption and distribution metrics for `d-SEAMS`, refreshed automatically each week from public registry and scholarly APIs. Machine-readable snapshot (including longitudinal history): [stats.json](https://wiki.dseams.info/assets/stats.json).
+Public, aggregate adoption and distribution metrics for `d-SEAMS`, refreshed automatically each week from public registry and scholarly APIs. Machine-readable snapshot (including longitudinal history): [stats.json](assets/stats.json).
 
 > **Privacy guarantee**: `d-SEAMS`, `seams`, and `pydseams` contain **zero** runtime telemetry and never phone home. All figures below come exclusively from public package registries, GitHub Releases, Zenodo, open bibliographic indexes, and cookieless Antics documentation aggregates.
 
