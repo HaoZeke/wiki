@@ -1,3 +1,6 @@
+# Keep Snapper config tracked; a global exclude of .*.* would hide it.
+!.snapperrc.toml
+
 ### https://raw.github.com/github/gitignore/cb0c6ef7ac68f2300409ee85501d9ad432cb4c7e/Python.gitignore
 
 # Byte-compiled / optimized / DLL files
