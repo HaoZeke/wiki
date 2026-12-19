@@ -70,11 +70,11 @@ nav:
       - Two ways to name ice: explanation/criteria.md
       - Other tools: explanation/other-tools.md
       - linkcell: explanation/linkcell.md
+      - rgsafemath: explanation/rgsafemath.md
   - Reference:
       - Glossary: reference/glossary.md
       - Structure gallery: reference/gallery.md
       - Publications: reference/publications.md
-      - Usage & Adoption Stats: stats.md
       - Usage & Adoption Stats: stats.md
       - Earlier pages:
           - seams CLI: examples/cli.md

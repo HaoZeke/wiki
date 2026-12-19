@@ -34,3 +34,10 @@ Deposited records are listed in the [Zenodo community](https://zenodo.org/commun
 - Franzblau, primitive rings. *Phys. Rev. B* 44, 4925 (1991). doi [10.1103/PhysRevB.44.4925](https://doi.org/10.1103/PhysRevB.44.4925).
 
 The cage coordinate used for nucleation follows the topological network criterion of the d-SEAMS papers above. Stoddard and Ford, *J. Comput. Phys.* 27, 291 (1977), is the cluster decomposition that size is computed with.
+
+## Certified arithmetic
+
+- Goswami, [rgsafemath](https://rgsafemath.rgoswami.me/): certified compensated floating-point, Ozaki Scheme II, and elementary kernels (2026). See [rgsafemath](../explanation/rgsafemath.md).
+- Ogita, Rump, and Oishi, accurate sum and dot product (`Dot2`, `Sum2`). *SIAM J. Sci. Comput.* 26 (6), 1955-1988 (2005). doi [10.1137/030601818](https://doi.org/10.1137/030601818).
+- Ozaki, Uchino, and Imamura, Ozaki Scheme II modular matrix multiplication. *Int. J. High Perform. Comput. Appl.* (2026). doi [10.1177/10943420261467787](https://doi.org/10.1177/10943420261467787).
+- Demmel and Nguyen, parallel reproducible summation (`repro`). *IEEE Trans. Comput.* 64 (7), 2060-2070 (2015). doi [10.1109/TC.2014.2345391](https://doi.org/10.1109/TC.2014.2345391).

@@ -4,7 +4,7 @@ d-SEAMS reads a molecular-dynamics frame and names the ice in it. One engine doe
 
 The product page is [dseams.info](https://dseams.info). The engine book is [docs.dseams.info](https://docs.dseams.info). Language books:
 
-- [Python](https://docs.dseams.info/stable/python.html) and the [Frame book](https://d-seams.github.io/PydSEAMSlib/)
+- [Python](https://docs.dseams.info/stable/python.html) and the [Frame book](https://python.dseams.info/)
 - [Julia](https://docs.dseams.info/stable/julia.html)
 - [Rust](https://docs.dseams.info/stable/rust.html)
 - [R](https://r.dseams.info/)
@@ -13,6 +13,8 @@ The product page is [dseams.info](https://dseams.info). The engine book is [docs
 - [PLUMED](https://plumed.dseams.info/)
 
 [linkcell](https://linkcell.dseams.info/) is a separate library for periodic neighbour search. d-SEAMS builds cutoff lists and mutual k-nearest lists of that kind. It is not a language binding.
+
+[rgsafemath](https://rgsafemath.rgoswami.me/) is an optional certified floating-point library for compensated dot products, Ozaki Scheme II, and reproducible reductions; see [rgsafemath](explanation/rgsafemath.md).
 
 ## Start here
 
